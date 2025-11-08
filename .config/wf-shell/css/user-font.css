@@ -1,0 +1,12 @@
+.wf-panel .command-output label, 
+.wf-panel .network label, 
+.wf-panel .notification,
+.wf-panel .window-button label {
+    font-family: SF Pro Display;
+    font-size: 14px;
+    font-weight: 500;
+}
+.wf-panel .clock {
+	font-size: 14px;
+	font-weight: 700;
+}
